@@ -33,9 +33,9 @@ Acharya Institute of Technology, Bengaluru
 
 ## Experience (Safe & Verifiable)
 
-### Technical / Data Support (Short-Term Engagement)  
+### Data Analyst (contract)  
 **Syscrops Technologies Pvt. Ltd. – Bengaluru**  
-**Duration:** 1 Month (Project / Probation Based)
+**Duration:** October 2024  Jan 2025 (Contract)
 
 - Supported data preparation and basic analysis tasks  
 - Assisted in maintaining records and validating datasets  
