@@ -35,7 +35,7 @@ Acharya Institute of Technology, Bengaluru
 
 ### Data Analyst (contract)  
 **Syscrops Technologies Pvt. Ltd. – Bengaluru**  
-**Duration:** October 2024  Jan 2025 (Contract)
+**Duration:** October 2024  Jan 2025 
 
 - Supported data preparation and basic analysis tasks  
 - Assisted in maintaining records and validating datasets  
